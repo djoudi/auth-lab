@@ -1,0 +1,5 @@
+No syntax errors detected in overlay/routes/web.php
+No syntax errors detected in overlay/tests/Feature/AuthLabTest.php
+No syntax errors detected in overlay/app/Http/Controllers/AuthController.php
+Bash syntax: PASS
+Composer indisponible : installation Laravel, tests Feature, PostgreSQL et PowerShell non exécutés.
